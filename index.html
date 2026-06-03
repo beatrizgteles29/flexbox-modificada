@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bandas d rock famosas - flexbox</title>
+</head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bandas de Rock Famosas</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #ffe6f0;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            background: linear-gradient(to right, #ff4da6, #ff99cc);
+            padding: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            transition: 0.5s;
+        }
+
+        nav a:hover {
+            color: #93027b;
+            transform: scale(1.1);
+        }
+
+        header {
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1 {
+            color: #cc0066;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #660033;
+        }
+
+        .bandas-box {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 30px;
+        }
+
+        .item {
+            width: 180px;
+            height: 120px;
+            background: linear-gradient(to right, #ff4da6, #ff99cc);
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.3);
+            transition: 0.5s;
+        }
+
+        .item:hover {
+            transform: scale(1.15) rotate(5deg);
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 30px;
+        }
+
+        .card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 250px;
+            background-color: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            transition: 0.5s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .card h2 {
+            color: #cc0066;
+            margin: 10px 0;
+        }
+
+        .card p {
+            color: #444;
+        }
+
+        footer {
+            background-color: #ff4da6;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer a:hover {
+            color: #93027b;
+        }
+
+        @media(max-width:768px) {
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <a href="#">Início</a>
+        <a href="#">Sobre</a>
+        <a href="#">Bandas</a>
+        <a href="#">Contato</a>
+    </nav>
+
+    <header>
+        <h1>Bandas de Rock Famosas</h1>
+        <p>Conheça algumas das maiores bandas da história do rock.</p>
+    </header>
+
+    <section class="bandas-box">
+        <div class="item">AC/DC</div>
+        <div class="item">The Beatles</div>
+        <div class="item">Black Sabbath</div>
+        <div class="item">Guns N' Roses</div>
+        <div class="item">Metallica</div>
+        <div class="item">Pink Floyd</div>
+        <div class="item">Queen</div>
+        <div class="item">Rolling Stones</div>
+        <div class="item">Led Zeppelin</div>
+    </section>
+
+    <section class="container">
+
+        <div class="card">
+            <img src="./img/acdc.jpg" alt="AC/DC">
+            <h2>AC/DC</h2>
+            <p>Banda australiana famosa por clássicos do hard rock.</p>
+        </div>
+
+        <div class="card">
+            <img src="./img/beatles.jpg" alt="The Beatles">
+            <h2>The Beatles</h2>
+            <p>Uma das bandas mais influentes da história da música.</p>
+        </div>
+
+        <div class="card">
+            <img src="./img/black_sabbath.jpg" alt="Black Sabbath">
+            <h2>Black Sabbath</h2>
+            <p>Considerada pioneira do heavy metal.</p>
+        </div>
+
+        <div class="card">
+            <img src="./img/guns.jpg" alt="Guns N' Roses">
+            <h2>Guns N' Roses</h2>
+            <p>Conhecida por sucessos como Sweet Child O' Mine.</p>
+        </div>
+
+        <div class="card">
+            <img src="./img/metallica.jpg" alt="Metallica">
+            <h2>Metallica</h2>
+            <p>Uma das maiores bandas de thrash metal do mundo.</p>
+        </div>
+
+        <div class="card">
+            <img src="./img/pinkfloyd.jpg" alt="Pink Floyd">
+            <h2>Pink Floyd</h2>
+            <p>Famosa por álbuns conceituais e inovadores.</p>
+        </div>
+
+        <div class="card">
+            <img src="./img/queen.jpg" alt="Queen">
+            <h2>Queen</h2>
+            <p>Grupo britânico liderado por Freddie Mercury.</p>
+        </div>
+
+        <div class="card">
+            <img src="./img/rolling.png" alt="Rolling Stones">
+            <h2>Rolling Stones</h2>
+            <p>Ícone mundial do rock com décadas de carreira.</p>
+        </div>
+
+        <div class="card">
+            <img src="./img/zeppelin.jpg" alt="Led Zeppelin">
+            <h2>Led Zeppelin</h2>
+            <p>Referência do hard rock e rock clássico.</p>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>
+            Desenvolvido por Beatriz Teles |
+            <a href="https://www.instagram.com/teles.bibiz" target="_blank">
+                @teles.bibiz
+            </a>
+        </p>
+    </footer>
+
+</body>
+
+</html>
+```
